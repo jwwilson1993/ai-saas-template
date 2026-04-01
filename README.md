@@ -2,47 +2,68 @@
 
 A premium one-page React landing page template built for AI startups, SaaS products, and waitlist launches.
 
-## Features
+## 🚀 Preview
+
+### Desktop
+
+![Hero](./assets/desktop-hero.png)
+![Sections](./assets/desktop-sections.png)
+
+### Mobile
+
+![Mobile](./assets/mobile-hero.png)
+
+---
+
+## ✨ Features
 
 * Modern premium dark UI
-* Built with React and Vite
-* Fully responsive design
+* Fully responsive layout
+* Built with React + Vite
+* Smooth animations with Framer Motion
 * Reusable component structure
-* Editable content from a single data file
+* Editable content from a single file
 * Pricing section with featured plan
 * Interactive FAQ accordion
-* CTA section
-* Smooth animations with Framer Motion
+* Clean CTA and navigation flow
 
-## Tech Stack
+---
+
+## ⚙️ Tech Stack
 
 * React
 * Vite
 * CSS
 * Framer Motion
 
-## Getting Started
+---
 
-Clone the repository and install dependencies:
-
-npm install
-npm run dev
-
-## Customization
+## 🧠 Customization
 
 All main content can be edited in:
 
 src/data/siteData.js
 
-You can easily update:
+Update:
 
-* Brand name
-* Hero text
-* Features
-* Pricing plans
-* FAQ content
+* brand name
+* hero text
+* features
+* pricing
+* FAQ
 
-## Project Structure
+---
+
+## 📦 Getting Started
+
+Install dependencies and start development server:
+
+npm install
+npm run dev
+
+---
+
+## 📁 Project Structure
 
 src/
 components/
@@ -59,16 +80,20 @@ App.jsx
 main.jsx
 index.css
 
-## Use Cases
+---
 
-This template is a good fit for:
+## 🎯 Use Cases
+
+Perfect for:
 
 * AI startup landing pages
-* SaaS product pages
+* SaaS product websites
 * Waitlist pages
+* Indie project launches
 * Product marketing pages
-* Digital product showcases
 
-## License
+---
+
+## 📄 License
 
 This project is intended for portfolio and commercial template use.
