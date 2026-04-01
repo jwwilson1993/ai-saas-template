@@ -1,0 +1,9 @@
+.footer {
+  border-top: 1px solid #1d2330;
+  padding: 2rem 0;
+}
+
+.footer-content {
+  text-align: center;
+  color: #9aa3b5;
+}

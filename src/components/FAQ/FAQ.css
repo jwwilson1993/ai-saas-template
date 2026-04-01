@@ -1,0 +1,98 @@
+.faq {
+  background:
+    radial-gradient(circle at 10% 20%, rgba(109, 124, 255, 0.07), transparent 28%),
+    transparent;
+}
+
+.faq-wrap {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.faq-heading {
+  position: sticky;
+  top: 110px;
+}
+
+.section-kicker {
+  color: #9db0ff;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+}
+
+.left {
+  text-align: left;
+  margin-bottom: 0.8rem;
+}
+
+.section-copy {
+  color: #b6bfd1;
+  max-width: 38ch;
+}
+
+.accordion {
+  display: grid;
+  gap: 1rem;
+}
+
+.faq-card {
+  background: linear-gradient(180deg, #151925 0%, #111622 100%);
+  border: 1px solid #242b3d;
+  border-radius: 20px;
+  padding: 0.5rem 1.1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.faq-card:hover {
+  border-color: #8ea2ff;
+  box-shadow: 0 12px 28px rgba(109, 124, 255, 0.08);
+}
+
+.faq-card.open {
+  border-color: #6d7cff;
+  box-shadow: 0 12px 30px rgba(109, 124, 255, 0.12);
+}
+
+.faq-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: transparent;
+  box-shadow: none;
+  padding: 1rem 0;
+  text-align: left;
+}
+
+.faq-trigger:hover {
+  transform: none;
+  box-shadow: none;
+  opacity: 1;
+}
+
+.faq-icon {
+  color: #9db0ff;
+  font-size: 1.4rem;
+  line-height: 1;
+}
+
+.faq-answer {
+  color: #c8cfdd;
+  padding: 0 0 1rem;
+}
+
+@media (max-width: 900px) {
+  .faq-wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-heading {
+    position: static;
+  }
+}

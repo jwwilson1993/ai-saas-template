@@ -1,0 +1,379 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(109, 124, 255, 0.18), transparent 28%),
+    radial-gradient(circle at 85% 20%, rgba(90, 200, 255, 0.12), transparent 22%),
+    linear-gradient(180deg, #0c111b 0%, #0a0d13 55%, #0b0d12 100%);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 44px 44px;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.hero-layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 3rem;
+  align-items: center;
+  padding: 6rem 0 4rem;
+}
+
+.hero-content {
+  max-width: 720px;
+}
+
+.eyebrow {
+  display: inline-block;
+  padding: 0.45rem 0.85rem;
+  margin-bottom: 1.25rem;
+  border-radius: 999px;
+  border: 1px solid rgba(142, 162, 255, 0.3);
+  background: rgba(142, 162, 255, 0.08);
+  color: #9db0ff;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 7vw, 5.6rem);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  max-width: 10ch;
+  margin-bottom: 1.15rem;
+}
+
+.hero-text {
+  max-width: 620px;
+  margin-bottom: 2rem;
+  color: #c3cbdb;
+  font-size: 1.08rem;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.trust-pill {
+  padding: 0.55rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid #242b3d;
+  background: rgba(255, 255, 255, 0.03);
+  color: #d8deeb;
+  font-size: 0.92rem;
+}
+
+.hero-visual {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  min-height: 420px;
+  margin-left: auto;
+}
+
+.dashboard-card {
+  border: 1px solid rgba(109, 124, 255, 0.16);
+  background: rgba(18, 24, 36, 0.88);
+  backdrop-filter: blur(14px);
+  border-radius: 28px;
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+.main-card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 2rem;
+  padding: 1.5rem;
+}
+
+.mini-badge {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(109, 124, 255, 0.12);
+  color: #aebaff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.main-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 1.15rem;
+}
+
+.metric-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.9rem;
+  margin-bottom: 1.25rem;
+}
+
+.metric-box {
+  padding: 1rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.metric-label {
+  display: block;
+  font-size: 0.82rem;
+  color: #aab4c8;
+  margin-bottom: 0.35rem;
+}
+
+.metric-box strong {
+  font-size: 1.35rem;
+}
+
+.chart {
+  height: 180px;
+  display: flex;
+  align-items: end;
+  gap: 0.65rem;
+  padding-top: 0.5rem;
+}
+
+.chart span {
+  flex: 1;
+  border-radius: 999px 999px 10px 10px;
+  background: linear-gradient(180deg, #8ea2ff 0%, #5d6eff 100%);
+  box-shadow: 0 10px 24px rgba(109, 124, 255, 0.16);
+  animation: pulseBars 3.2s ease-in-out infinite;
+}
+
+.chart span:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.chart span:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.chart span:nth-child(4) {
+  animation-delay: 0.45s;
+}
+
+.chart span:nth-child(5) {
+  animation-delay: 0.6s;
+}
+
+.chart span:nth-child(6) {
+  animation-delay: 0.75s;
+}
+
+.chart span:nth-child(7) {
+  animation-delay: 0.9s;
+}
+
+.floating-card {
+  position: absolute;
+  right: 0;
+  bottom: 1rem;
+  width: 220px;
+  padding: 1rem 1.1rem;
+}
+
+.floating-label {
+  color: #9ca7bc;
+  font-size: 0.85rem;
+  margin-bottom: 0.35rem;
+}
+
+.hero-orb {
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(90px);
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.hero-orb-one {
+  width: 260px;
+  height: 260px;
+  left: -40px;
+  top: 80px;
+  background: rgba(109, 124, 255, 0.24);
+}
+
+.hero-orb-two {
+  width: 240px;
+  height: 240px;
+  right: 40px;
+  bottom: 80px;
+  background: rgba(77, 192, 255, 0.16);
+}
+
+.button-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 160px;
+  padding: 0.95rem 1.45rem;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #7d8cff 0%, #5d6eff 100%);
+  color: white;
+  box-shadow: 0 12px 26px rgba(109, 124, 255, 0.22);
+}
+
+.button-link.secondary {
+  background: transparent;
+  border: 1px solid #6d7cff;
+  box-shadow: none;
+}
+
+@keyframes pulseBars {
+  0%,
+  100% {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(1.12);
+  }
+}
+
+/* =========================
+   TABLET
+   ========================= */
+@media (max-width: 950px) {
+  .hero {
+    min-height: auto;
+  }
+
+  .hero-layout {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    padding: 5rem 0 3.5rem;
+  }
+
+  .hero h1 {
+    max-width: 12ch;
+  }
+
+  .hero-visual {
+    max-width: 100%;
+    min-height: auto; /* NOTE: stops weird extra height */
+    margin-left: 0;
+  }
+
+  .main-card {
+    position: relative; /* NOTE: no more absolute stacking on smaller screens */
+    top: auto;
+    left: auto;
+    right: auto;
+    padding: 1.4rem;
+  }
+
+  .floating-card {
+    position: relative; /* NOTE: stack naturally under main card */
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    margin-top: 1rem;
+  }
+}
+
+/* =========================
+   MOBILE
+   ========================= */
+@media (max-width: 640px) {
+  .hero-layout {
+    gap: 2rem;
+    padding: 4.5rem 0 3rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.4rem, 11vw, 3.8rem);
+    max-width: 100%;
+  }
+
+  .hero-text {
+    font-size: 1rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .button-link {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .trust-row {
+    gap: 0.6rem;
+  }
+
+  .trust-pill {
+    width: 100%;
+    text-align: center;
+  }
+
+  .main-card {
+    padding: 1.15rem;
+    border-radius: 22px;
+  }
+
+  .main-card h3 {
+    font-size: 1.15rem;
+  }
+
+  .metric-row {
+    grid-template-columns: 1fr; /* NOTE: single column on phones */
+    gap: 0.75rem;
+  }
+
+  .metric-box {
+    padding: 0.9rem;
+  }
+
+  .metric-box strong {
+    font-size: 1.2rem;
+  }
+
+  .chart {
+    height: 140px;
+    gap: 0.45rem;
+  }
+
+  .floating-card {
+    padding: 0.95rem 1rem;
+    border-radius: 22px;
+  }
+
+  .hero-orb-one,
+  .hero-orb-two {
+    opacity: 0.25; /* NOTE: reduce visual noise on mobile */
+  }
+}
